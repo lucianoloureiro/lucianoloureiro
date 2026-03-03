@@ -21,7 +21,7 @@ Atualmente, utilizo Python para desenvolver soluções de coleta e análise de d
 
 ---
 
-### 🛠️ Tecnologias e Habilidades
+### Tecnologias e Habilidades
 
 #### **Bancos de Dados & Dados**
 * **Microsoft SQL Server:** Sólida experiência em desenvolvimento de rotinas, scripts de correção e consultas complexas.
@@ -54,7 +54,7 @@ Atualmente, utilizo Python para desenvolver soluções de coleta e análise de d
 
 ---
 
-### 📈 Estatísticas do GitHub
+### Estatísticas do GitHub
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LucianoLoureiro&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Luciano" />
   
