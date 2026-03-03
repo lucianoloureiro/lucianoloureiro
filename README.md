@@ -12,7 +12,7 @@ Sou um Analista de Sistemas com sólida experiência em projetos de TI e suporte
 </div>
 
 
-### 🚀 Projetos de Estudo (Python & Automação)
+### Projetos de Estudo (Python & Automação)
 
 Atualmente, utilizo Python para desenvolver soluções de coleta e análise de dados, aplicando lógica de programação para otimizar processos manuais:
 
